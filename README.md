@@ -1,4 +1,4 @@
-# Time Capsule Manager
+# Digital Capsule Manager
 
 A console-based **C++ application** that demonstrates the practical implementation of core **Data Structures and Algorithms (DSA)** concepts by simulating a digital time capsule management system.
 
