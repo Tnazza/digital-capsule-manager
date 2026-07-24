@@ -1,0 +1,8 @@
+Time Travel Letter,Read this in 2030,10,Goal,secret123
+Message to Future Me,Keep growing and stay humble,12,Goal,
+Secret Wish,Win a scholarship,7,Secret,pass321
+Warning,Dont speak  Not a word  Not even in your thoughts  It listens  And now it knows your name ,7,Horror,hushnow
+Reminder for Finals,Study daily for 3 hrs,5,Reminder,
+Dont Look Up,Its above you.,4,Horror,noneedtorun
+The Package,If this message gets to you they found me Burn everything,4,Thriller,burnitall
+The Last Key,I destroyed the vault  If they still opened it I’m already dead ,3,Suspense,keyzero
